@@ -1,8 +1,8 @@
-# Text Decoration Example
+# Text Shadow Example
 
 css_code = """
 h1 {
-    text-decoration: underline;
+    text-shadow: 2px 2px 5px gray;
 }
 """
 
